@@ -3,7 +3,7 @@ TSO Mobile REST API Reference
 
 All examples shown below are parsed into JSON objects after processing responses
 as documented in [Handling
-Responses](https://github.com/cscape/miamitransit-docs/wiki/TSO-Mobile-API#handling-responses)
+Responses](https://github.com/cscape/miamitransit-docs/wiki/TSO-Mobile#handling-responses)
 
 Routes API
 ----------
