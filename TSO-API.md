@@ -1,8 +1,8 @@
 TSO Mobile REST API Reference
 =============================
 
-All examples shown below are parsed into JSON after processing responses as
-documented in [Handling
+All examples shown below are parsed into JSON objects after processing responses
+as documented in [Handling
 Responses](https://github.com/cscape/miamitransit-docs/wiki/TSO-Mobile-API#handling-responses)
 
 Routes API
@@ -10,12 +10,14 @@ Routes API
 
 ### GET Routes/GetRouteFromToken
 
-Returns a JSON object containing route stops, names,
+Returns a JSON object containing route stops, names, and points along the route
+path. This API can return either a single route or all routes for a given
+Service Area.
 
 #### Resource URL
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-https://rest.tsoapi.com/Routes/GetRouteFromToken
+https://rest.tsoapi.com/routes/getRouteFromToken
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 #### Parameters
@@ -93,3 +95,14 @@ https://rest.tsoapi.com/MappingController/GetUnitFromRoute?tkn=582EB861-9C13-4C8
 
 **GetGeofences**  
 ???
+
+Public Transportation API
+-------------------------
+
+Some systems like the Aventura Express Shuttle Bus don’t support the Routes API,
+since it’s hard to find the Service Area Token. In those cases, this endpoint
+must be used. The `id` parameter here identifies Service Area IDs instead of
+`tkn`.
+
+**GetModuleInfoPublic**  
+https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES&id=26082&lan=en
