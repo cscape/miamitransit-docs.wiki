@@ -114,4 +114,6 @@ must be used. The `id` parameter here identifies Service Area IDs instead of
 **GetModuleInfoPublic**  
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES&id=26082&lan=en
 
+https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=NEWS&id=26082&lan=en
+
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=UNITS_LOCATION_ROUTE&id=85862&lan=en
