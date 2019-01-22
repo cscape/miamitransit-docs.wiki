@@ -5,6 +5,13 @@ All examples shown below are parsed into JSON objects after processing responses
 as documented in [Handling
 Responses](https://github.com/cscape/miamitransit-docs/wiki/TSO-Mobile#handling-responses)
 
+### Additional Reference
+
+- https://publictransportation.tsomobile.com/rest/Routes/help
+- https://publictransportation.tsomobile.com/rest/PubTrans/help
+- https://publictransportation.tsomobile.com/rest/MappingController/help
+- https://publictransportation.tsomobile.com/rest/Drivers/help
+
 Routes API
 ----------
 
