@@ -7,10 +7,13 @@ Responses](https://github.com/cscape/miamitransit-docs/wiki/TSO-Mobile#handling-
 
 ### Additional Reference
 
-- https://publictransportation.tsomobile.com/rest/Routes/help
-- https://publictransportation.tsomobile.com/rest/PubTrans/help
-- https://publictransportation.tsomobile.com/rest/MappingController/help
-- https://publictransportation.tsomobile.com/rest/Drivers/help
+-   https://publictransportation.tsomobile.com/rest/Routes/help
+
+-   https://publictransportation.tsomobile.com/rest/PubTrans/help
+
+-   https://publictransportation.tsomobile.com/rest/MappingController/help
+
+-   https://publictransportation.tsomobile.com/rest/Drivers/help
 
 Routes API
 ----------
@@ -117,5 +120,7 @@ https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES&id=26082&lan=en
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=NEWS&id=26082&lan=en
 
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=WAI_NEAREST_STOPS&id=26082&f1=25.732710400000002&f2=-80.2594816&lan=en
+
+https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES_BYTKN&id=-1&f1=B3AA2632-F410-410A-9D61-3F9B6703F013&lan=en
 
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=UNITS_LOCATION_ROUTE&id=85862&lan=en
