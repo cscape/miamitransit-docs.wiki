@@ -73,7 +73,7 @@ curl -X POST \
 
 #### Example Response
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 {
   "success": false,
   "departureTimes": [
@@ -89,7 +89,7 @@ curl -X POST \
   ],
   "insufficientSeats": []
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 ### GET TrainStatus
 
@@ -119,7 +119,7 @@ GET https://luxapi.verbinteractive.com/api/TrainStatus?arrival=MIA&departureDate
 
 #### Example Response
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 [
   {
     "actualArrival": "2019-01-22T06:12:00",
@@ -212,7 +212,7 @@ GET https://luxapi.verbinteractive.com/api/TrainStatus?arrival=MIA&departureDate
     "train": "501"
   }
 ]
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 Sessions API
 ------------
@@ -256,20 +256,20 @@ the Sessions API (without the string quotes).
 
 #### Example Request
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```bash
 curl -X POST \
   https://luxapi.verbinteractive.com/api/Booking/availability \
   -H 'Content-Type: application/json' \
   -H 'SessionId: td5a2w3egcqkyfncmkcarasl' \
   -d '{"d1":"PBI","o1":"MIA","dd1":"2019-02-08","p":null,"pax":2}'
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 #### Example Response
 
 Note: Only `data.trips[0].flights` and `data.lowestFares[0]` contain repeated
 arrays with a length greater than 1.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 {
   "trips": [{
     "destination": "PBI",
@@ -430,4 +430,4 @@ arrays with a length greater than 1.
   ],
   "promotionStatus": ""
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
