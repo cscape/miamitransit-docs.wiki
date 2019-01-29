@@ -129,6 +129,12 @@ https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTE_STOPS_AND_UNITS&i
 
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=UNITS_LOCATION_ROUTE&id=92089&lan=en
 
+```
+id: Stop ID
+f1: Company ID
+https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=STOPINFO_WITHOVERLAPS&id=1067128&f1=30109&lan=en
+```
+
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES_BYTKN&id=-1&f1=B3AA2632-F410-410A-9D61-3F9B6703F013&lan=en
 
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=UNITS_LOCATION_ROUTE&id=85862&lan=en
