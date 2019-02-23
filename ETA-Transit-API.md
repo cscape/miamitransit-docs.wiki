@@ -56,7 +56,7 @@ GET http://trirailpublic.etaspot.net/service.php?service=get_vehicles&includeETA
 
 #### Example Response
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 {
   "get_vehicles": [
     {
@@ -119,7 +119,7 @@ GET http://trirailpublic.etaspot.net/service.php?service=get_vehicles&includeETA
     }
   ]
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 ### get_service_announcements
 
@@ -133,11 +133,11 @@ GET http://cgpublic.etaspot.net/service.php?service=get_service_announcements&to
 
 #### Example Response
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 {
   "get_service_announcements": []
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 ### get_routes
 
@@ -151,25 +151,25 @@ GET http://trirailpublic.etaspot.net/service.php?service=get_routes&token=TESTIN
 
 #### Example Response
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 {
-  get_routes: [{
-    abbr: "TR",
-    color: "#006c86",
-    encLine: "qgm|C`mzhNuONcGLmJLgYNoRNmEH}HBeYVyOBiHFoIL}JJcdA|@cw@l@sF@_DDaE?S@CD@BQCiAAwVPyX\\aNLubD`Buj@V}IMyI_BaIuDqGcGuE_I_qAodD}QkZwj@as@[WAD@AOUuDcFeTmXoR_V{IcL}Vi[gYm^cqAy`BiL_OcKoOeVy^iIqK{KyG}M{BwNFks@|@eRPak@r@seBlBga@NuULEADKG?e@FsBD{f@\\aLL_aAl@B?BEuBDcv@b@aIIoIi@sWmBsMiAuk@cEsOeAaCQk@I@B?E?B[CsGe@_GI{F\\_NdCwFjAwXnK}JlB}ZtEoM\\aM{A_MqBcMe@yL@kWRqVJmg@Z_K@wJPsJJcj@\\cKBBI@@@QEF]JmBDgYNka@ZkJL{WPiMD{^TmPSuPoDqhAs_@w_C{w@kRqEyf@qG}y@{KsDa@DR@ACCc@MiB[kd@uGeuB}X}vBeY_ScC}f@uGcaBoTsFu@@AiNgBa~A}SqHmAuH{AqTaFqy@yQ}dAuU@BB?wM}CmH_BsIaBuI{@oIQqhFvBgRF}Q?cQ}CqNuI{K_M}d@}h@gy@}~@?BBDA?DEA@GCmWaZkH_IeYwMkOq@{b@NmoAT}z@FcrBb@aM?uA@SBFB?AB?EAw@AySBwTPkTFmJCgKeAu{GgfBqPoCiPg@uOx@oOrA{OT_b@^mPG}OsBg_AyNiIkA{FYcEGeEAF??@AAEBYC}NKcgBaAcRIcoAo@cSQ{z@e@ivAaB_A??E@@BC?B_@@}AAel@u@_I]cIa@kI[{IDyv@dEwOv@oOq@yNmBuN\\iNzCaOrB}a@nE_RbAwRe@k{@gD{RS{v@@yJe@wIoDkGyGsFeHoOsQaIcFgJiBkTg@kFNcFp@kFJ_J?aDRqDXsLGL@NIE@m@?sBEiDe@gDUgDCqDBoDFsDP}`A~HoXtBwlA|CgK`@oJpBgIpEyFjGgOfWkApBeCtEgNzU",
-    id: 1,
-    name: "Tri-Rail",
-    order: 1,
-    showDirection: !0,
-    showPlatform: !0,
-    showScheduleNumber: 1,
-    showVehicleCapacity: !1,
-    stops: [1, 18, 2, 17, 3, 16, 4, 15, 5, 14, 6, 13, 7, 12, 8, 11, 9, 10],
-    type: "Inbound",
-    vType: "Train"
+  "get_routes": [{
+    "abbr": "TR",
+    "color": "#006c86",
+    "encLine": "qgm|C`mzhNuONcGLmJLgYNoRNmEH}HBeYVyOBiHFoIL}JJcdA|@cw@l@sF@_DDaE?S@CD@BQCiAAwVPyX\\aNLubD`Buj@V}IMyI_BaIuDqGcGuE_I_qAodD}QkZwj@as@[WAD@AOUuDcFeTmXoR_V{IcL}Vi[gYm^cqAy`BiL_OcKoOeVy^iIqK{KyG}M{BwNFks@|@eRPak@r@seBlBga@NuULEADKG?e@FsBD{f@\\aLL_aAl@B?BEuBDcv@b@aIIoIi@sWmBsMiAuk@cEsOeAaCQk@I@B?E?B[CsGe@_GI{F\\_NdCwFjAwXnK}JlB}ZtEoM\\aM{A_MqBcMe@yL@kWRqVJmg@Z_K@wJPsJJcj@\\cKBBI@@@QEF]JmBDgYNka@ZkJL{WPiMD{^TmPSuPoDqhAs_@w_C{w@kRqEyf@qG}y@{KsDa@DR@ACCc@MiB[kd@uGeuB}X}vBeY_ScC}f@uGcaBoTsFu@@AiNgBa~A}SqHmAuH{AqTaFqy@yQ}dAuU@BB?wM}CmH_BsIaBuI{@oIQqhFvBgRF}Q?cQ}CqNuI{K_M}d@}h@gy@}~@?BBDA?DEA@GCmWaZkH_IeYwMkOq@{b@NmoAT}z@FcrBb@aM?uA@SBFB?AB?EAw@AySBwTPkTFmJCgKeAu{GgfBqPoCiPg@uOx@oOrA{OT_b@^mPG}OsBg_AyNiIkA{FYcEGeEAF??@AAEBYC}NKcgBaAcRIcoAo@cSQ{z@e@ivAaB_A??E@@BC?B_@@}AAel@u@_I]cIa@kI[{IDyv@dEwOv@oOq@yNmBuN\\iNzCaOrB}a@nE_RbAwRe@k{@gD{RS{v@@yJe@wIoDkGyGsFeHoOsQaIcFgJiBkTg@kFNcFp@kFJ_J?aDRqDXsLGL@NIE@m@?sBEiDe@gDUgDCqDBoDFsDP}`A~HoXtBwlA|CgK`@oJpBgIpEyFjGgOfWkApBeCtEgNzU",
+    "id": 1,
+    "name": "Tri-Rail",
+    "order": 1,
+    "showDirection": true,
+    "showPlatform": true,
+    "showScheduleNumber": 1,
+    "showVehicleCapacity": false,
+    "stops": [1, 18, 2, 17, 3, 16, 4, 15, 5, 14, 6, 13, 7, 12, 8, 11, 9, 10],
+    "type": "Inbound",
+    "vType": "Train"
   }]
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 ### get_patterns
 
@@ -184,23 +184,23 @@ GET http://trirailpublic.etaspot.net/service.php?service=get_patterns&token=TEST
 
 #### Example Response
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 {
-  get_patterns: [{
-    color: "#2E3191",
-    decLine: [],
-    encLine: "qgm|C`mzhNuONcGLmJLgYNoRNmEH}HBeYVyOBiHFoIL}JJcdA|@cw@l@sF@_DDuE@}ABwVPyX\\aNLubD`Buj@V}IMyI_BaIuDqGcGuE_I_qAodD}QkZak@es@wEiGeTmXoR_V{IcL}Vi[gYm^cqAy`BiL_OcKoOeVy^iIqKuDsCeFeCgFoAuFk@wNFks@|@eRPak@r@seBlBga@NuULaD?{f@\\aLLmdAl@cv@b@aIIoIi@sWmBsMiAuk@cEsOeAaCQeAKsGe@_GI{F\\_NdCwFjAwXnK}JlB}ZtEoM\\aM{A_MqBcMe@yL@kWRqVJmg@Z_K@wJPsJJcj@\\cKBeD@kXLka@ZkJL{WPiMD{^TmPSuPoDqhAs_@w_C{w@kRqEyf@qG}y@{KsDa@iC[kd@uGeuB}X}vBeY_ScC}f@uGcaBoTsFu@gNiBa~A}SqHmAuH{AqTaFqy@yQ}dAuUqMyCmH_BsIaBuI{@oIQqhFvBgRF}Q?cQ}CqNuI{K_M}d@}h@gy@}~@oW_ZkH_ImKaHwLuDkOq@{b@NmoAT}z@FcrBb@aM?iBBkUBwTPkTFmJCgKeAu{GgfBqPoCiPg@uOx@oOrA{OT_b@^mPG}OsBg_AyNiIkA{FYcEG_FA}NKcgBaAcRIcoAo@cSQ{z@e@ivAaBwDCel@u@_I]cIa@kI[{IDyv@dEwOv@qGK}Fe@yNmBoFKeGh@iNzCaOrB}a@nE_RbAwRe@k{@gD{RS{v@@yJe@{DoA{C_BkGyGsFeHoOsQaIcFgJiBkTg@kFNcFp@kFJ_J?aDRqDXsLGiCKeDi@{AOoAAgDCqDBoDFsDP}`A~HoXtBwlA|CgK`@oJpBgIpEyFjGgOfWkApBeCtEaLrR",
-    extID: "1",
-    id: 1,
-    length: 75,
-    name: "Northbound",
-    routeNames: ["Tri-Rail"],
-    routes: [1],
-    stations: [],
-    type: 1
+  "get_patterns": [{
+    "color": "#2E3191",
+    "decLine": [],
+    "encLine": "qgm|C`mzhNuONcGLmJLgYNoRNmEH}HBeYVyOBiHFoIL}JJcdA|@cw@l@sF@_DDuE@}ABwVPyX\\aNLubD`Buj@V}IMyI_BaIuDqGcGuE_I_qAodD}QkZak@es@wEiGeTmXoR_V{IcL}Vi[gYm^cqAy`BiL_OcKoOeVy^iIqKuDsCeFeCgFoAuFk@wNFks@|@eRPak@r@seBlBga@NuULaD?{f@\\aLLmdAl@cv@b@aIIoIi@sWmBsMiAuk@cEsOeAaCQeAKsGe@_GI{F\\_NdCwFjAwXnK}JlB}ZtEoM\\aM{A_MqBcMe@yL@kWRqVJmg@Z_K@wJPsJJcj@\\cKBeD@kXLka@ZkJL{WPiMD{^TmPSuPoDqhAs_@w_C{w@kRqEyf@qG}y@{KsDa@iC[kd@uGeuB}X}vBeY_ScC}f@uGcaBoTsFu@gNiBa~A}SqHmAuH{AqTaFqy@yQ}dAuUqMyCmH_BsIaBuI{@oIQqhFvBgRF}Q?cQ}CqNuI{K_M}d@}h@gy@}~@oW_ZkH_ImKaHwLuDkOq@{b@NmoAT}z@FcrBb@aM?iBBkUBwTPkTFmJCgKeAu{GgfBqPoCiPg@uOx@oOrA{OT_b@^mPG}OsBg_AyNiIkA{FYcEG_FA}NKcgBaAcRIcoAo@cSQ{z@e@ivAaBwDCel@u@_I]cIa@kI[{IDyv@dEwOv@qGK}Fe@yNmBoFKeGh@iNzCaOrB}a@nE_RbAwRe@k{@gD{RS{v@@yJe@{DoA{C_BkGyGsFeHoOsQaIcFgJiBkTg@kFNcFp@kFJ_J?aDRqDXsLGiCKeDi@{AOoAAgDCqDBoDFsDP}`A~HoXtBwlA|CgK`@oJpBgIpEyFjGgOfWkApBeCtEaLrR",
+    "extID": "1",
+    "id": 1,
+    "length": 75,
+    "name": "Northbound",
+    "routeNames": ["Tri-Rail"],
+    "routes": [1],
+    "stations": [],
+    "type": 1
   }]
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 ### get_stops
 
@@ -224,7 +224,7 @@ GET http://trirailpublic.etaspot.net/service.php?service=get_stops&stopIDs=2&tok
 
 #### Example Response
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 {
   "get_stops": [
     {
@@ -247,7 +247,7 @@ GET http://trirailpublic.etaspot.net/service.php?service=get_stops&stopIDs=2&tok
     }
   ]
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 ### get_stopimages
 
@@ -269,7 +269,7 @@ GET http://cgpublic.etaspot.net/service.php?service=get_stopimages&token=TESTING
 
 #### Example Response
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```json
 {
   "get_stopimages": [
     {
@@ -287,4 +287,4 @@ GET http://cgpublic.etaspot.net/service.php?service=get_stopimages&token=TESTING
     }
   ]
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
