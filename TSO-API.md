@@ -104,7 +104,8 @@ Parameters: `lan` (Current Language), `geofencesid` (Selected Routes), `tkn`
 **GetUnitFromRoute**  
 https://rest.tsoapi.com/MappingController/GetUnitFromRoute?tkn=582EB861-9C13-4C89-B491-15F0AFBF9F47&geofencesid=95836&lan=en
 
-**GetUnitFromRouteAntibunching**https://rest.tsoapi.com/MappingController/GetUnitFromRouteAntibunching?tkn=582EB861-9C13-4C89-B491-15F0AFBF9F47&geofencesid=95836&lan=en
+**GetUnitFromRouteAntibunching**
+https://rest.tsoapi.com/MappingController/GetUnitFromRouteAntibunching?tkn=582EB861-9C13-4C89-B491-15F0AFBF9F47&geofencesid=95836&lan=en
 
 **GetGeofences**  
 ???
@@ -118,12 +119,34 @@ must be used. The `id` parameter here identifies Service Area IDs instead of
 `tkn`.
 
 **GetModuleInfoPublic**  
-https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES&id=26082&lan=en
 
-https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=NEWS&id=26082&lan=en
+- https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES&id=26082&lan=en
 
+- https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=NEWS&id=26082&lan=en
+
+```
+"Where Am I"/Nearby Stops
+id: Company ID
+f1: latitude
+f2: longitude
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=WAI_NEAREST_STOPS&id=26082&f1=25.732710400000002&f2=-80.2594816&lan=en
+```
 
-https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES_BYTKN&id=-1&f1=B3AA2632-F410-410A-9D61-3F9B6703F013&lan=en
+```
+id: internal ROUTE ID
+https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTE_STOPS_AND_UNITS&id=92089&lan=en
+```
 
+```
+id: internal ROUTE ID
+https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=UNITS_LOCATION_ROUTE&id=92089&lan=en
 https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=UNITS_LOCATION_ROUTE&id=85862&lan=en
+```
+
+```
+id: internal Stop ID
+f1: Company ID
+https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=STOPINFO_WITHOVERLAPS&id=1067128&f1=30109&lan=en
+```
+
+- https://rest.tsoapi.com/PubTrans/GetModuleInfoPublic?Key=ROUTES_BYTKN&id=-1&f1=B3AA2632-F410-410A-9D61-3F9B6703F013&lan=en
