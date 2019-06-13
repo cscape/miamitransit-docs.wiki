@@ -8,12 +8,6 @@ departure/arrival estimates.
 All valid responses should return plain JSON. Ensure your code handles errors
 properly in the case that another type of response is returned.
 
-> ### **Important Note** 
-> Complete and extended documentation is available *only* by request.
-> This information is strictly confidential and a reason must be provided in clear detail as to why it's needed.
->
-> Contact [security@cyberscape.co](mailto:security@cyberscape.co?subject=Request%20for%20Brightline%20API%20Documentation) with your full name, company affiliation (if applicable), and a clear reason for the request.
-
 Basics
 ------
 
